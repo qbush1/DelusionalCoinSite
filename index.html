@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delusional Coin ($DELULU) — Tokenized belief, confidence, and freedom.</title>
+  <meta name="description" content="DELULU isn’t just a coin — it’s a movement. Tokenized belief, confidence, and freedom. Join the network of dreamers turning delusion into reality.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <meta property="og:title" content="Delusional Coin ($DELULU) — Tokenized belief, confidence, and freedom.">
+  <meta property="og:description" content="DELULU isn’t just a coin — it’s a movement. Tokenized belief, confidence, and freedom. Join the network of dreamers turning delusion into reality.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/logo-448.png">
+  <meta name="theme-color" content="#ff1493">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <!-- GSAP (CDN) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+<div class="noise"></div>
+
+<header class="site-header" role="banner">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/images/logo-448.png" alt="Delusional Coin logo" width="36" height="36" loading="eager">
+      <span class="brand-text">$DELULU</span>
+    </a>
+
+    <button class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="site-nav" role="navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="tokenomics.html">Tokenomics</a>
+      <span class="sep"></span>
+      <a href="https://x.com/DelusionCTO" aria-label="X (Twitter)" target="_blank" rel="noopener" class="icon-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 3h3.1l-6.8 7.8L22 21h-6.8l-4.3-5.6L5.7 21H2.6l7.3-8.4L2 3h7l3.9 5.2L17.5 3zm-1.2 16h1.7L7.9 5H6.1l10.2 14z"/></svg>
+      </a>
+      <a href="#" aria-label="YouTube" target="_blank" rel="noopener" class="icon-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.3 3.5 12 3.5 12 3.5s-7.3 0-9.4.6A3 3 0 0 0 .5 6.2 31.8 31.8 0 0 0 0 12a31.8 31.8 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2.1.6 9.4.6 9.4.6s7.3 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.8 31.8 0 0 0 24 12a31.8 31.8 0 0 0-.5-5.8zM9.5 15.5v-7l6.5 3.5-6.5 3.5z"/></svg>
+      </a>
+      <a href="#" aria-label="TikTok" target="_blank" rel="noopener" class="icon-link">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M41 17.7a13.1 13.1 0 0 1-7.8-2.6v12.5A10.2 10.2 0 1 1 23 17.6v5.5a4.7 4.7 0 1 0 3 4.4V2h6.4a13 13 0 0 0 8.6 7.5V17.7z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram" target="_blank" rel="noopener" class="icon-link">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 1.8a3.4 3.4 0 1 1 0 6.8 3.4 3.4 0 0 1 0-6.8zM18 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container" aria-label="Hero">
+    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="hero-left">
+      <h1 class="glow-pink title-hero">Delusional Coin</h1>
+      <p class="subtitle">Believe first. Build together. Turn <span class="accent">delusion</span> into reality.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://dexscreener.com/solana/gnnjhyq7jswm6ytfnnpkjwgemeeaepba3peg3ywhqoyw" target="_blank" rel="noopener">Trade on Raydium</a>
+        <a class="btn-secondary" href="about.html">About</a>
+        <a class="btn-secondary" href="tokenomics.html">Tokenomics</a>
+      </div>
+
+      <div class="glass stats-card reveal">
+        <div class="stat">
+          <span class="label">Price</span>
+          <span id="live-price" class="value">--</span>
+        </div>
+        <div class="stat">
+          <span class="label">Market Cap</span>
+          <span id="live-mcap" class="value">--</span>
+        </div>
+        <div class="stat">
+          <span class="label">Last Updated</span>
+          <span id="live-updated" class="value">--</span>
+        </div>
+      </div>
+
+      <div class="glass progress goals reveal" aria-label="Progress to Market Cap Goals">
+        <h3>Progress to Goal</h3>
+        <div class="progress-row">
+          <div class="progress-label">
+            <strong>$1M</strong>
+            <span id="p1m-text" class="micro"></span>
+          </div>
+          <div class="bar"><div id="bar-1m" class="fill"></div></div>
+        </div>
+        <div class="progress-row">
+          <div class="progress-label">
+            <strong>$1B</strong>
+            <span id="p1b-text" class="micro"></span>
+          </div>
+          <div class="bar"><div id="bar-1b" class="fill"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="coin-wrap reveal tilt">
+        <img src="assets/images/delulu-coin-transparent.png" width="520" height="520" alt="Delusional Coin" class="coin-hero" loading="eager">
+      </div>
+    </div>
+
+    <div class="ticker" role="region" aria-label="Live Price Ticker">
+      <div id="ticker-track" class="ticker-track">
+        <span>DELULU • PRICE: <span id="t-price">--</span></span>
+        <span>• MARKET CAP: <span id="t-mcap">--</span></span>
+        <span>• SUPPLY: 1,000,000,000</span>
+        <span>• CONTRACT: BDWvvvKU…2Bbonk</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <h2 class="section-title reveal center">The Delulu Thesis</h2>
+    <div class="prose card glass reveal center">
+      <p>DELULU isn’t just a coin - it’s a movement.</p><p>A tokenized culture of belief, confidence, and freedom.</p><p>We stand against the ordinary life that society expects us to live.</p><p>We are the ones bold enough to dream, to take action, and to create our own future.</p><p>This is more than crypto - it’s a mentality.</p><p>Delusion is power. It’s believing in your vision long before anyone else does.</p><p>But DELULU is also a community - a network of dreamers and believers united by one idea:</p><p>that the impossible becomes possible when enough of us refuse to doubt ourselves.</p><p>It’s tokenized belief. Every holder is a part of the story — a living symbol of confidence, persistence, and freedom.</p><p>Together, we turn delusion into reality.</p>
+    </div>
+  </section>
+
+  
+  <section class="section container">
+    <h2 class="section-title reveal center">Why $DELULU</h2>
+    <div class="card-grid">
+      <div class="info-card glass tilt reveal">
+        <h3>Community-Owned</h3>
+        <p>100% in circulation. No pre-mine. No vesting. No tax.</p>
+      </div>
+      <div class="info-card glass tilt reveal">
+        <h3>Liquidity Strength</h3>
+        <p>Immutable. 76.3% LP burned, 23.7% locked under Raydium authority.</p>
+      </div>
+      <div class="info-card glass tilt reveal">
+        <h3>Culture & Movement</h3>
+        <p>Tokenized belief, confidence, and freedom. Dreamers turn delusion into reality.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donations -->
+  <section class="section container">
+    <h2 class="section-title reveal">Support the Movement</h2>
+    <div class="card glass reveal center donate">
+      <p class="lead">If you want to fuel the community treasury, donate SOL to:</p>
+      <p><code class="code" id="donation-address">92kNM7Cs9xA57HTKaZxSQXCFoCbupgaAicpKzMLS3GVw</code></p>
+      <div class="cta-row center">
+        <button class="btn-primary" id="copy-address" type="button">Copy Address</button>
+      </div>
+      <p class="micro">Donations go to a community-led multisig for marketing, growth, and ops.</p>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="cta-panel reveal">
+      <h3>Join the movement.</h3>
+      <p>We build with conviction before validation.</p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://x.com/DelusionCTO" target="_blank" rel="noopener">Follow on X</a>
+        <a class="btn-outline" href="https://dexscreener.com/solana/gnnjhyq7jswm6ytfnnpkjwgemeeaepba3peg3ywhqoyw" target="_blank" rel="noopener">View Chart</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" role="contentinfo">
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="brand-row">
+        <img src="assets/images/logo-448.png" alt="Delusional Coin logo" width="36" height="36" loading="lazy">
+        <strong>$DELULU</strong>
+      </div>
+      <p class="tagline">Tokenized belief. Confidence. Freedom.</p>
+      <div class="socials">
+        <a href="https://x.com/DelusionCTO" class="btn-outline" target="_blank" rel="noopener">X</a>
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">YouTube</a>
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">TikTok</a>
+        <a href="#" class="btn-outline" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Disclaimer</h4>
+      <p class="small">Disclaimer: $DELULU is a community-driven digital asset created for entertainment, cultural, and educational purposes. It does not represent an investment contract, security, or financial instrument of any kind. The token has no intrinsic monetary value or guaranteed utility.
+Nothing shared by the $DELULU team, community members, or on affiliated platforms should be interpreted as financial, legal, or tax advice. Always conduct your own research and consult qualified professionals before engaging in any blockchain or token transactions.
+Participation in the $DELULU ecosystem is voluntary and at the user’s own risk. The team and community contributors make no promises regarding future price performance, liquidity, or project development outcomes.
+By interacting with $DELULU, you acknowledge and agree that you do so for entertainment and community engagement purposes only.</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> Delusional Coin · Contract: <span class="code">BDWvvvKUS9c3C4Rz1w9tk5uD519CzD2f6n7zBk2Bbonk</span></p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
