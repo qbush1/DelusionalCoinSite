@@ -1,0 +1,3 @@
+https://delusionalcoin.org is a custom-built marketing/landing site for Delusional Coin. The site features a high-contrast, neon-on-black visual style, animated coin elements, and promo sections like tokenomics, project goals, roadmap, and “Why $DELULU.”
+
+The site is not just static marketing content - it displays live token stats (price, market cap, supply targets, etc.). Those values come from my own Node.js/Express service running on a subdomain. That service queries the CoinGecko API, caches the response to avoid rate limits, and exposes a clean JSON endpoint. The frontend (custom HTML/CSS/JS) calls that endpoint to render the latest data in real time without hitting CoinGecko directly.
